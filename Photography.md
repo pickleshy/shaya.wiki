@@ -6,5 +6,7 @@ My photography has appeared in [Nature](https://www.nature.com/articles/d41586-0
 
 Drop by my [portfolio](https://www.shayalyonphotography.com/) for more photos, as well as information about my services, rates, and how to work together.
 
+![image](https://github.com/user-attachments/assets/7751aaa6-ae09-4c33-93a3-d8247494250d)
+
 
 Taking photographs in Seattle. (Photo by Mike Holzinger)
