@@ -1,5 +1,3 @@
-_Product manager, photographer, and community advocate_
-
 * [[Photography]]
 * [[Tech]]
 * [[Writing]]
@@ -7,7 +5,7 @@ _Product manager, photographer, and community advocate_
 
 # Welcome.
 
-Hi. My name is Shaya. I lead the creation of useful software tools, photograph people in their element, and support communities by bringing together people and resources.
+Hi. My name is Shaya. I'm a product manager, photographer, and community advocate. I lead the creation of useful software tools, photograph people in their element, and support communities by bringing together people and resources.
 
 I also enjoy creative and interdisciplinary thought. Here’s what I’ve been working on (last updated 2022... lots has changed, but I'm slow to update this page!):
 
