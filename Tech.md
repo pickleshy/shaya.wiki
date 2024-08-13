@@ -1,0 +1,3 @@
+In 2013 I began work on the [Live Music Project](https://www.livemusicproject.org/), now a 501(c)(3) non-profit organization dedicated to increasing arts access and arts community. LMP’s core product is an international [community calendar](https://www.livemusicproject.org/events/) for performances of classical and contemporary music. The calendar builds visibility for local performing arts organizations while connecting new and returning listeners with live musical experiences.
+
+I also worked as a software product manager at Answers.com, Vitals, and Avvo. All the details about my time working in tech (and, before that, as a night news editor) are on [LinkedIn](http://www.linkedin.com/in/shaya).
