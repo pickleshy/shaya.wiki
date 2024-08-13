@@ -1,26 +1,21 @@
-[Shaya Lyon](http://shayalyon.com/)
+_Product manager, photographer, and community advocate_
 
-Product manager, photographer, and community advocate
-
-* [Home](http://shayalyon.com/)
-* [Photography](http://shayalyon.com/photography/)
-* [Tech](http://shayalyon.com/tech/)
-* [Writing](http://shayalyon.com/writing/)
-* [Contact](http://shayalyon.com/contact/)
+* [[Photography]]
+* [[Tech]]
+* [[Writing]]
+* [[Contact]]
 
 # Welcome.
 
 Hi. My name is Shaya. I lead the creation of useful software tools, photograph people in their element, and support communities by bringing together people and resources.
 
-I also enjoy creative and interdisciplinary thought. Here’s what I’ve been working on:
+I also enjoy creative and interdisciplinary thought. Here’s what I’ve been working on (last updated 2022... lots has changed, but I'm slow to update this page!):
 
 ## **Photography.**
 
-A large-scale photographic mural in collaboration with the [Seattle Glassblowing Studio](https://seattleglassblowing.com/).
+Portraits of musicians, artists, cultural experts.
 
 ## **Tech.**
-
-Working with the wonderful folks at [Cinapse.io](https://cinapse.io/), an on-set digital management tool for major motion pictures & premium television.
 
 Leading a team of volunteers at the Seattle-based arts nonprofit [Live Music Project](https://www.livemusicproject.org/), to develop new features for LMP’s international community calendar of classical music concerts.
 
