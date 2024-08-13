@@ -1,9 +1,11 @@
+# Shaya Lyon's Website
+
 * [[Photography]]
 * [[Tech]]
 * [[Writing]]
 * [[Contact]]
 
-# Welcome.
+## Welcome.
 
 Hi. My name is Shaya. I'm a product manager, photographer, and community advocate. I lead the creation of useful software tools, photograph people in their element, and support communities by bringing together people and resources.
 
