@@ -19,6 +19,8 @@ Portraits of musicians, artists, cultural experts.
 
 Leading a team of volunteers at the Seattle-based arts nonprofit [Live Music Project](https://www.livemusicproject.org/), to develop new features for LMP’s international community calendar of classical music concerts.
 
+Also fun little projects with Claude, like this [reality TV bubble chart](https://pickleshy.github.io/realitytv/chart.html) visualizing 20 years of reality tv, ranked on a scale of wholesome to depraved. 
+
 ## **Writing.**
 
 Occasionally, I write about music and technology for Chamber Music Magazine. Here’s a [partial list](http://shayalyon.com/writing/) of those articles and other contributions.
